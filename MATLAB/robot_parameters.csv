@@ -1,0 +1,54 @@
+key,value_SI,pilot_SI,unit,status,source,confidence,verification
+battery,3.8,,kg,user,16.12 kullanıcı düzeltmesi,yüksek,Paket ve BMS kapsamını tart
+mBody,18.84838999744333,,kg,derived,32 sabit parça ve batarya ile tij düzeltmeleri,orta,Robotun yaklaşık tartımıyla karşılaştır
+mL,1.385,,kg,user_CAD,16.12.2026 kullanıcı tartımı ve SOLIDWORKS,orta,Dönen ek adaptörün kapsamını doğrula
+mR,1.385,,kg,user_CAD,16.12.2026 kullanıcı tartımı ve SOLIDWORKS,orta,Dönen ek adaptörün kapsamını doğrula
+totalCAD,19.80622999744334,,kg,CAD,SOLIDWORKS 34 bileşen,yüksek,Özgün dosya toplamı
+totalCorrected,21.61838999744333,,kg,derived,Batarya ve tij düzeltmeleri dahil,orta,totalMeasured ile karşılaştır
+totalMeasured,21.250,,kg,user_approx,16.12.2026 kullanıcı tartımı,belirsiz,Tartı çözünürlüğü ve tekrarlar bilinmiyor
+r,0.100,,m,user_CAD,İki teker için ortak model yarıçapı,orta,Kaymasız yuvarlanma kabulü
+rLeft,0.100,,m,user_CAD,16.12.2026 sol teker kullanıcı kabulü ve CAD,orta,Esneme gözlenmedi
+rRight,0.100,,m,user_CAD,16.12.2026 sağ teker kullanıcı kabulü ve CAD,orta,Esneme gözlenmedi
+radiusGeomL,0.1,,m,CAD,16 destek noktası sol,yüksek,Lastiği ölç
+radiusGeomR,0.1,,m,CAD,16 destek noktası sağ,yüksek,Lastiği ölç
+track,0.3842,,m,CAD,Teker orta düzlemleri,yüksek,İzi ölç
+axleCadX,0,,m,CAD,Montaj koordinatları,yüksek,Mil doğrultusu CAD X
+axleCadY,0,,m,CAD,Montaj koordinatları,yüksek,Mil orta noktası
+axleCadZ,-0.075,,m,CAD,Montaj koordinatları,yüksek,Mil orta noktası
+dx,-5.678525732253692e-13,,m,derived,CG ileri,orta,Terazi ve eğim testi
+dy,-0.000001563462767561139,,m,derived,CG sol,orta,İki teker yük farkı
+height,0.1351007962843802,,m,derived,150 mm alt tabla ile gövde CG yüksekliği,düşük,Tij kütlesini ve dağılımı doğrula
+Iy,,0.8691852715768682,kg*m^2,estimate,CG kilitli rotorlar dahil,düşük,Sarkaç veya tanımlama
+IxxCG,,0.988888660941561,kg*m^2,estimate,Homojen CAD,düşük,Sarkaç
+IzzCG,,0.16988842233725174,kg*m^2,estimate,Homojen CAD,düşük,Sarkaç
+IxyCG,,-4.05018508355527e-12,kg*m^2,estimate,Homojen CAD,düşük,Tensör doğrulaması
+IxzCG,,-1.580821879259062e-12,kg*m^2,estimate,Homojen CAD,düşük,Tensör doğrulaması
+IyzCG,,0.00000802465635719281,kg*m^2,estimate,Homojen CAD,düşük,Tensör doğrulaması
+IyAxle,,1.2132103296509984,kg*m^2,derived,Paralel eksen,düşük,Sarkaç
+rodLength,1,,m,user_CAD,Dört eşit tij 16.12.2026,yüksek,Kullanıcı ve SOLIDWORKS uyumlu
+rodLowerZ,0.0652,,m,user_CAD,Mil üstünde alt uç,yüksek,Konum teyit edildi
+rodUpperZ,1.0652,,m,user_CAD,Mil üstünde üst uç,yüksek,Konum teyit edildi
+rodMassCAD,0.434,,kg,CAD_override,1400 mm için referans kütle,orta,Kullanıcı açıklaması
+rodReferenceLength,1.4,,m,user,434 g kütlenin referans boyu,yüksek,16.12 kullanıcı açıklaması
+rodMassScaled,0.310,,kg,derived,434 g × 1000 / 1400 tek tij,orta,Sabit birim uzunluk kütlesi kabulü
+rodMassMeasured,,,kg,unknown,Tek tij için fiziksel ölçüm,belirsiz,Somun ve pul hariç tart
+JwL,,0.0063567771964936895,kg*m^2,estimate,Sol teker homojen geometri,düşük,Göbek ile eylemsizlik
+JwR,,0.0063567771964936895,kg*m^2,estimate,Sağ teker homojen geometri,düşük,Göbek ile eylemsizlik
+JrL,,0.00045,kg*m^2,estimate,V1 pilot sol,düşük,Rotor veri sayfası gerekli
+JrR,,0.00045,kg*m^2,estimate,V1 pilot sağ,düşük,Rotor veri sayfası gerekli
+gear,,1,1,estimate,CAD eş eksenli doğrudan,orta,Mil turu ve teker turu
+imuX,,-0.065,m,estimate,IMG_4075 tij referanslı tahmin ve kullanıcı teyitli arka yön,düşük,Mil düzleminden arka ofset
+imuY,,,m,unknown,Yanal eksen,belirsiz,Sensör merkezini eksene göre ölç
+imuZ,,0.537,m,estimate,CAD yüzeyi 529 mm ve fotoğraftan yaklaşık 8 mm yükselti,düşük,Üst yüzeyden yonga merkezine yükseklik
+ppr,1600,,pulse/rev,user,V1.6 ve kullanıcı,yüksek,DIP iki sürücü
+sheet,0.003,,m,user,Şase sacı,yüksek,Kalınlık ve çelik kalitesi
+g,9.80665,,m/s^2,reference,Standart yerçekimi,yüksek,Standart değer
+bRoll,,1.5,N*s/m,estimate,V1 sönüm,düşük,Serbest yavaşlama
+fRoll,,0.18,N,estimate,V1 yuvarlanma,düşük,Çekme kuvveti
+vSmooth,,0.04,m/s,estimate,Yumuşatma,düşük,Sıfır hız civarı
+bAxle,,0.012,N*m*s/rad,estimate,Yatak sönümü toplam,düşük,Yavaşlama
+torque0,,3.2,N*m,estimate,V1 dinamik tork motor başına,düşük,Yük altında tork hız eğrisi
+omegaKnee,,12,rad/s,estimate,V1 köşe hızı,düşük,Tork hız eğrisi
+motorDamp,,0.1,N*m*s/rad,estimate,V1 sönüm motor başına,düşük,Hız basamağı
+driverLag,,0.002,s,estimate,V1 sürücü,düşük,Osiloskop ve takometre
+electricalCycles,,50,1,estimate,İki faz 1.8 derece varsayımı,orta,Motor kutup ve adım açısı

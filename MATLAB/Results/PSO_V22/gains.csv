@@ -1,0 +1,3 @@
+profile,Kp,Ki,Kd,Icap_Hz,Dfilter_ms,maxF_Hz,maxA_Hz_s,cost,simulinkDiff,reversal_ms
+PID,200,80,20,60,0,1200,3000,294.336402198065,0,0
+PSO,5,765,2.2,170,94,1200,3000,130.379985682588,0,475.000000000001
