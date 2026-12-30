@@ -1,6 +1,6 @@
 # İki tekerlekli denge robotunda PSO ile PID ayarı
 
-[English](README.md) · [Lisans önerisi](LICENSING.md) · [Kayıtlı sonuçlar](MATLAB/Results/PSO_V22/all_runs.csv)
+[English](README.md) · [MIT lisansı](LICENSE) · [Kapsam](LICENSING.md) · [Kayıtlı sonuçlar](MATLAB/Results/PSO_V22/all_runs.csv)
 
 Bu çevrimdışı MATLAB ve Simulink çalışması, iki tekerlekli robotun STEP frekansı üreten PID denetleyicisini ayarlar. Model, robotun CAD geometrisini ve kütle tahminlerini kullanır. Üç aramada tekrarlar dahil 7.936 aday değerlendirildi. **Üç aday da dört kısa benzetimi tamamladı. Hiçbiri 20 saniyelik koşuyu veya itme deneyini tamamlayamadı.** PSO kazançları fiziksel robotta sınanmadı.
 
@@ -122,3 +122,8 @@ PSO 2 uzun koşusunda ilk sınır 16,265 s, son kayıt 16,985 s. İlk sınır i�
 - [Results](MATLAB/Results/PSO_V22/) altında ilk arama `ilk_arama`, ikinci `ikinci_arama`, üçüncü ana klasördedir. Her `comparison.mat` 12 zaman serisini içerir. CSV özetleri ve ikinci aramanın seçili serileri ayrıca bulunur.
 - [MATLAB](MATLAB/) ortak model, denetleyici ve SLX dosyalarının tek kopyasını içerir. ESP32 V2.2 `Firmware.cpp` içindeki `balanceStep` aynı PID mantığını C++ ile uygular ve fiziksel darbe sayaçlarını kullanır. Çalıştırmak için firmware gerekmez.
 - [PSO_V22](MATLAB/PSO_V22/) arama, doğrulama ve panel kodlarını içerir. Saha verisine bağlı ders demosu, ham telemetri, V2.3 DRIVE, önbellek ve ders belgeleri paket dışında tutuldu.
+
+
+## Lisans
+
+Özgün kod, Simulink modeli ve dokümantasyon [MIT lisansı](LICENSE) kapsamındadır. Veri ve görsellerin kapsamı [lisans açıklamasında](LICENSING.md) belirtilmiştir.

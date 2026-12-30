@@ -1,13 +1,15 @@
-# License proposal / Lisans önerisi
+# License scope / Lisans kapsamı
 
-**Status — proposal only.** No license grant is included in this package.
+Copyright (c) 2026 eyupdrms
 
-For original code, documentation and simulation data, consider the [MIT License](https://choosealicense.com/licenses/mit/). It permits reuse, modification and redistribution, including commercial use, with the copyright and permission notices retained. It includes a warranty disclaimer.
+## English
 
-Before publication, confirm ownership and permission to distribute each contribution, including the SLX model and generated results. Check any course or institutional conditions. If approved, add the complete MIT text as `LICENSE` with the correct year and rights holder. Use the same terms for shared code in the robot project. Keep any third-party content under its own terms. MATLAB and Simulink are separate commercial products and are required locally for their respective features.
+The [MIT License](LICENSE) applies to the original MATLAB source files (`MATLAB/*.m` and `MATLAB/PSO_V22/*.m`), the project-authored Simulink model `MATLAB/Self_Balancing_Robot_V2.slx`, both READMEs, this documentation and the original signal-flow diagram `docs/block-diagram.png`. Keep the copyright and permission notices with copies or substantial portions.
 
-**Durum — yalnızca öneri.** Bu pakette lisans izni verilmemiştir.
+The MATLAB panel screenshot, plots, parameter ledger and saved simulation data are included for documentation and reproducibility. This notice grants no separate license for these assets or for third-party products, trademarks or software. MATLAB and Simulink remain subject to MathWorks terms.
 
-Özgün kod, dokümantasyon ve simülasyon verileri için [MIT lisansı](https://choosealicense.com/licenses/mit/) önerilir. Telif ve izin bildirimlerinin korunması koşuluyla ticari kullanım dahil yeniden kullanım, değişiklik ve dağıtıma izin verir. Garanti sunmaz.
+## Türkçe
 
-Yayımlamadan önce SLX modeli ve üretilen sonuçlar dahil her katkının hak sahipliğini, dağıtım iznini ve varsa ders veya kurum koşullarını doğrulayın. Uygunsa doğru yıl ve hak sahibi bilgileriyle tam MIT metnini `LICENSE` olarak ekleyin. Robot projesiyle ortak kodlarda aynı lisans koşullarını kullanın. Üçüncü taraf içeriklerin kendi koşulları geçerlidir. MATLAB ve Simulink ayrı ticari ürünlerdir.
+[MIT lisansı](LICENSE), özgün MATLAB kaynak dosyalarını (`MATLAB/*.m` ve `MATLAB/PSO_V22/*.m`), proje için oluşturulan `MATLAB/Self_Balancing_Robot_V2.slx` modelini, iki README dosyasını, bu belgeyi ve özgün `docs/block-diagram.png` sinyal akış şemasını kapsar. Kopyalarda ve eserin önemli bölümlerinde telif ve izin bildirimlerini koruyun.
+
+MATLAB panel görüntüsü, grafikler, parametre defteri ve kayıtlı benzetim verileri belgeleme ve sonuçları yeniden üretme amacıyla paylaşılmıştır. Bu bildirim söz konusu içerikler, üçüncü taraf ürünleri, markaları veya yazılımları için ayrı bir lisans vermez. MATLAB ve Simulink için MathWorks koşulları geçerlidir.

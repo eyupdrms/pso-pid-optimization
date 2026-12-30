@@ -1,6 +1,6 @@
 # PSO tuning of a two-wheel balancing robot
 
-[Türkçe](README.tr.md) · [License proposal](LICENSING.md) · [Saved results](MATLAB/Results/PSO_V22/all_runs.csv)
+[Türkçe](README.tr.md) · [MIT License](LICENSE) · [Scope](LICENSING.md) · [Saved results](MATLAB/Results/PSO_V22/all_runs.csv)
 
 This offline MATLAB and Simulink project tunes a STEP-frequency PID controller for a two-wheel robot. The model uses the robot's CAD geometry and mass estimates. The three searches evaluated 7,936 candidates, including repeated points. **All three candidates completed the four short simulations. None completed the 20 s or push test.** The optimized gains have no physical test results.
 
@@ -122,3 +122,8 @@ The PSO 2 long trace ends at 16.985 s after the first limit at 16.265 s. Use `ac
 - [Results](MATLAB/Results/PSO_V22/) holds run 1 in `ilk_arama`, run 2 in `ikinci_arama` and run 3 at the root. Each `comparison.mat` contains all 12 traces. CSV summaries and selected run 2 traces are included for inspection.
 - [MATLAB](MATLAB/) contains one copy of the shared model, controller and SLX. The ESP32 V2.2 `Firmware.cpp` function `balanceStep` implements the corresponding PID in C++ with physical pulse counters. No firmware is needed.
 - [PSO_V22](MATLAB/PSO_V22/) contains the custom search, verification and panel. The separate field-data demo, raw telemetry, V2.3 DRIVE, caches and course documents are outside this release.
+
+
+## License
+
+The original code, Simulink model and documentation are available under the [MIT License](LICENSE). See [license scope](LICENSING.md) for data and figures.
